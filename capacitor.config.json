@@ -1,7 +1,7 @@
 {
   "appId": "com.creatoraistudio.creatoraistudio",
   "appName": "CreatorAI Studio",
-  "webDir": ".",
+  "www": ".",
   "server": {
     "url": "https://shubhamsahuofficial2011-hue.github.io/CreatorAI-Studio/",
     "cleartext": false
